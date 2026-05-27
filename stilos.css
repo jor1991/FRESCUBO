@@ -1,0 +1,118 @@
+body{
+    margin-top: 0%;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 10px;
+    background-color: #f5deb39d;
+    text-decoration: none;
+    
+}
+ h1{
+    font-size: 25px;
+    margin-top: -1%;
+ }
+
+ h2{
+    margin-top: 8%;
+ }
+
+footer{
+    position: absolute;
+    bottom: 0;
+    font-size: medium;
+    color: rgba(0, 0, 0, 0.832);
+}
+
+  
+img{
+    width: 8%;
+
+}
+
+nav :hover{
+    transform: scale(1.5);
+    color:blue;
+    
+    
+}
+
+
+.navbar {
+    height: 50px;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0; 
+    left: 60rem;
+    font-size: 12px;
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+
+ }
+
+.navbar ul{
+    
+    list-style-type: none; 
+    margin: 0;
+    padding: 0;
+    display: flex; 
+
+}
+
+.navbar li{
+     display: block;
+    text-align: center;
+    padding: 15px 20px; 
+    text-decoration: none;
+    
+}
+
+nav ul li a {
+  padding: 15px 20px;
+  text-decoration: none;
+  
+  
+
+  }
+    
+  .fa-facebook{
+        display: inline-block;
+        justify-content: space-between;
+        margin: 5px;
+        top: 0 ;
+        position: absolute;
+        left: 30rem;
+        margin: 2%;
+        font-size: 20px;
+
+
+    }
+   
+    .fa-instagram{
+        display: inline-block;
+        justify-content: space-between;
+        margin: 5px;
+        top: 0;
+        position: absolute;
+        left: 20rem;
+        margin: 2%;
+        font-size: 20px;
+        
+    }
+    .fa-whatsapp{
+         display: inline-block;
+         justify-content: space-between;
+         margin: 5px;
+         top: 0;
+         position: absolute;
+         left: 40rem;
+         margin: 2%;
+         font-size: 20px;
+    }
+     .fa-brands:hover {
+        transform: scale(1.5);
+        color: aqua;
+    }
+
+    
+    
